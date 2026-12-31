@@ -4,18 +4,26 @@
 > Some invocations of cdrecord can cause destructive actions, such as erasing all the data on a disc.
 > More information: <https://manned.org/cdrecord>.
 
-- Display optical drives available to `cdrecord`:
+- List available optical drives:
 
-`cdrecord --devices`
+`cdrecord -scanbus`
 
-- Record ("burn") an audio-only disc:
+- Perform a test burn of an ISO image without writing to the disc:
 
-`cdrecord dev={{/dev/optical_drive}} -audio {{track*.cdaudio}}`
+`cdrecord -dummy dev={{/dev/cdrom}} {{file.iso}}`
 
-- Burn a file to a disc, ejecting the disc once done (some recorders require this):
+- Burn an ISO image to a disc:
 
-`cdrecord -eject dev={{/dev/optical_drive}} -data {{file.iso}}`
+`cdrecord dev={{/dev/cdrom}} {{file.iso}}`
 
-- Burn a file to the disc in an optical drive, potentially writing to multiple discs in succession:
+- Burn an ISO image to a disc, ejecting the disc once done (some recorders require this):
 
-`cdrecord -tao dev={{/dev/optical_drive}} -data {{file.iso}}`
+`cdrecord -eject dev={{/dev/cdrom}} {{file.iso}}`
+
+- Burn an audio CD from WAV files:
+
+`cdrecord dev={{/dev/cdrom}} -audio {{track1.wav track2.wav}}`
+
+- Erase a rewritable disc:
+
+`cdrecord -blank=fast dev={{/dev/cdrom}}`
