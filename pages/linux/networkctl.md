@@ -2,6 +2,7 @@
 
 > Query the status of network links.
 > Manage the network configuration using `systemd-networkd`.
+> Some subcommands such as `list`, `status`, `lldp`, etc. have their own usage documentation.
 > More information: <https://www.freedesktop.org/software/systemd/man/latest/networkctl.html>.
 
 - List existing links with their status:
