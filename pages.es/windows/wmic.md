@@ -25,8 +25,8 @@
 
 - Muestra campos específicos para un proceso específico:
 
-`wmic process where processid={{pid}} get {{name,commandline}}`
+`wmic process where processid={{process_id}} get {{name,commandline}}`
 
 - Termina un proceso:
 
-`wmic process {{pid}} delete`
+`wmic process {{process_id}} delete`

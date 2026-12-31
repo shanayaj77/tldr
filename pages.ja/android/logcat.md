@@ -17,7 +17,7 @@
 
 - 指定したPIDのログを表示します:
 
-`logcat --pid {{pid}}`
+`logcat --pid {{process_id}}`
 
 - 特定のパッケージのプロセスのログを表示します:
 

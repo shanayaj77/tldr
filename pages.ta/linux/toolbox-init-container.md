@@ -6,4 +6,4 @@
 
 - இயங்கும் கருவிப்பெட்டியை துவக்கவும்:
 
-`toolbox init-container --gid {{gid}} --home {{வீடு}} --home-link --media-link --mnt-link --monitor-host --shell {{ஷெல்}} --uid {{uid}} --user {{பயனர்}}`
+`toolbox init-container --gid {{group_id}} --home {{வீடு}} --home-link --media-link --mnt-link --monitor-host --shell {{ஷெல்}} --uid {{user_id}} --user {{பயனர்}}`

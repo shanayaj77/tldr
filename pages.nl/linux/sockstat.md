@@ -18,12 +18,12 @@
 
 - Toon alleen sockets van het opgegeven `pid` of proces:
 
-`sockstat -P {{pid|proces}}`
+`sockstat -P {{process_id|proces}}`
 
 - Toon alleen sockets van de opgegeven `uid` of gebruiker:
 
-`sockstat -U {{uid|gebruiker}}`
+`sockstat -U {{user_id|gebruiker}}`
 
 - Toon alleen sockets van de opgegeven `gid` of groep:
 
-`sockstat -G {{gid|groep}}`
+`sockstat -G {{group_id|groep}}`

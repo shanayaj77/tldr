@@ -17,7 +17,7 @@
 
 - 顯示特定 PID 的日誌：
 
-`logcat --pid {{pid}}`
+`logcat --pid {{process_id}}`
 
 - 顯示特定套件的程序日誌：
 

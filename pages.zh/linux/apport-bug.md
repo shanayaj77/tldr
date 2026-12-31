@@ -17,4 +17,4 @@
 
 - 报告某个进程的错误：
 
-`apport-bug {{pid}}`
+`apport-bug {{process_id}}`

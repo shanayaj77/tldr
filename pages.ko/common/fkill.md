@@ -9,4 +9,4 @@
 
 - PID, 이름 또는 포트로 프로세스를 종료:
 
-`fkill {{pid|name|:port}}`
+`fkill {{process_id|name|:port}}`

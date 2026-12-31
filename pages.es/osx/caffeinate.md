@@ -13,7 +13,7 @@
 
 - Evita que el sistema entre en reposo hasta que finalice un proceso con el PID especificado:
 
-`caffeinate -w {{pid}}`
+`caffeinate -w {{process_id}}`
 
 - Evita que entre en reposo (usa `<Ctrl c>` para salir):
 

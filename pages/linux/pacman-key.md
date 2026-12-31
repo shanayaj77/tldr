@@ -22,16 +22,16 @@
 
 - Receive a key from a key server:
 
-`sudo pacman-key {{[-r|--recv-keys]}} "{{uid|name|email}}"`
+`sudo pacman-key {{[-r|--recv-keys]}} "{{user_id|name|email}}"`
 
 - Print the fingerprint of a specific key:
 
-`pacman-key {{[-f|--finger]}} "{{uid|name|email}}"`
+`pacman-key {{[-f|--finger]}} "{{user_id|name|email}}"`
 
 - Sign an imported key locally:
 
-`sudo pacman-key --lsign-key "{{uid|name|email}}"`
+`sudo pacman-key --lsign-key "{{user_id|name|email}}"`
 
 - Remove a specific key:
 
-`sudo pacman-key {{[-d|--delete]}} "{{uid|name|email}}"`
+`sudo pacman-key {{[-d|--delete]}} "{{user_id|name|email}}"`

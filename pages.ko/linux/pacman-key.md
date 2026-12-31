@@ -22,16 +22,16 @@
 
 - 키 서버에서 키 수신:
 
-`sudo pacman-key {{[-r|--recv-keys]}} "{{uid|name|email}}"`
+`sudo pacman-key {{[-r|--recv-keys]}} "{{user_id|name|email}}"`
 
 - 특정 키의 지문 출력:
 
-`pacman-key {{[-f|--finger]}} "{{uid|name|email}}"`
+`pacman-key {{[-f|--finger]}} "{{user_id|name|email}}"`
 
 - 가져온 키를 로컬에서 서명:
 
-`sudo pacman-key --lsign-key "{{uid|name|email}}"`
+`sudo pacman-key --lsign-key "{{user_id|name|email}}"`
 
 - 특정 키 제거:
 
-`sudo pacman-key {{[-d|--delete]}} "{{uid|name|email}}"`
+`sudo pacman-key {{[-d|--delete]}} "{{user_id|name|email}}"`

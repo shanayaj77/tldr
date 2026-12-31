@@ -9,7 +9,7 @@
 
 - Vincula um processo ao gdb:
 
-`gdb {{[-p|--pid]}} {{pid}}`
+`gdb {{[-p|--pid]}} {{process_id}}`
 
 - Depura usando um arquivo de "core dump":
 

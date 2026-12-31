@@ -5,11 +5,11 @@
 
 - Muestra la puntuación OOM-killer del proceso con un identificador específico:
 
-`choom {{[-p|--pid]}} {{pid}}`
+`choom {{[-p|--pid]}} {{process_id}}`
 
 - Modifica la puntuación OOM-killer de un proceso específico:
 
-`choom {{[-p|--pid]}} {{pid}} {{[-n|--adjust]}} {{-1000..+1000}}`
+`choom {{[-p|--pid]}} {{process_id}} {{[-n|--adjust]}} {{-1000..+1000}}`
 
 - Ejecuta un comando con una puntuación OOM-killer específica:
 

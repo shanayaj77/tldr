@@ -5,12 +5,12 @@
 
 - Sprawdź limity procesów i uprawnienia:
 
-`prctl {{pid}}`
+`prctl {{process_id}}`
 
 - Sprawdź limity procesów i uprawnienia w formacie przetwarzalnym przez maszynę:
 
-`prctl -P {{pid}}`
+`prctl -P {{process_id}}`
 
 - Uzyskaj określony limit dla uruchomionego procesu:
 
-`prctl -n process.max-file-descriptor {{pid}}`
+`prctl -n process.max-file-descriptor {{process_id}}`

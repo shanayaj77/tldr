@@ -5,11 +5,11 @@
 
 - 실행 중인 프로세스의 PID로 CPU 친화도 가져오기:
 
-`taskset {{[-p|--pid]}} {{[-c|--cpu-list]}} {{pid}}`
+`taskset {{[-p|--pid]}} {{[-c|--cpu-list]}} {{process_id}}`
 
 - 실행 중인 프로세스의 PID로 CPU 친화도 설정:
 
-`taskset {{[-p|--pid]}} {{[-c|--cpu-list]}} {{cpu_id}} {{pid}}`
+`taskset {{[-p|--pid]}} {{[-c|--cpu-list]}} {{cpu_id}} {{process_id}}`
 
 - 단일 CPU에 대한 친화도로 새 프로세스 시작:
 

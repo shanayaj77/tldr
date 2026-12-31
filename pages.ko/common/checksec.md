@@ -13,7 +13,7 @@
 
 - 프로세스의 보안 속성을 나열:
 
-`checksec proc {{pid}}`
+`checksec proc {{process_id}}`
 
 - 실행 중인 커널의 보안 속성을 나열:
 

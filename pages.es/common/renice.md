@@ -7,11 +7,11 @@
 
 - Aumenta/disminuye la prioridad del [p]roceso:
 
-`renice -n {{3}} -p {{pid}}`
+`renice -n {{3}} -p {{process_id}}`
 
 - Aumenta/disminuye la prioridad de todos los procesos de un [u]suario:
 
-`renice -n {{-4}} -u {{uid|usuario}}`
+`renice -n {{-4}} -u {{user_id|usuario}}`
 
 - Aumenta/disminuye la prioridad de todos los procesos que pertenecen a un [g]rupo:
 

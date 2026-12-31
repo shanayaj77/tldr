@@ -17,7 +17,7 @@
 
 - 显示特定 PID 的日志：
 
-`logcat --pid {{pid}}`
+`logcat --pid {{process_id}}`
 
 - 显示特定包的进程日志：
 

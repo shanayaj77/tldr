@@ -17,7 +17,7 @@
 
 - Gib System-Logs für die spezifizierte PID aus:
 
-`logcat --pid {{pid}}`
+`logcat --pid {{process_id}}`
 
 - Gib System-Logs für den Prozess eines bestimmten Packets aus:
 

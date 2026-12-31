@@ -17,7 +17,7 @@
 
 - Muestra registros de un proceso específico:
 
-`logcat --pid {{pid}}`
+`logcat --pid {{process_id}}`
 
 - Muestra registros del proceso de un paquete específico:
 

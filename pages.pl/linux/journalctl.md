@@ -30,7 +30,7 @@
 
 - Wyświetl wszystkie wiadomości podanego procesu:
 
-`journalctl _PID={{pid}}`
+`journalctl _PID={{process_id}}`
 
 - Wyświetl wszystkie wiadomości podanego pliku wykonywalnego:
 

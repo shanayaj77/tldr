@@ -18,12 +18,12 @@
 
 - 지정된 `pid` 또는 프로세스의 소켓만 표시:
 
-`sockstat -P {{pid|프로세스}}`
+`sockstat -P {{process_id|프로세스}}`
 
 - 지정된 `uid` 또는 사용자의 소켓만 표시:
 
-`sockstat -U {{uid|사용자}}`
+`sockstat -U {{user_id|사용자}}`
 
 - 지정된 `gid` 또는 그룹의 소켓만 표시:
 
-`sockstat -G {{gid|그룹}}`
+`sockstat -G {{group_id|그룹}}`

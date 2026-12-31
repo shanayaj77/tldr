@@ -26,7 +26,7 @@
 
 - Lista arquivos abertos por um certo processo, dado o seu PID:
 
-`lsof -p {{pid}}`
+`lsof -p {{process_id}}`
 
 - Lista arquivos abertos em um diretório:
 

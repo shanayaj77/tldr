@@ -6,4 +6,4 @@
 
 - Inicializa un Toolbx que está en funcionamiento:
 
-`toolbox init-container --gid {{gid}} --home {{directorio_home}} --home-link --media-link --mnt-link --monitor-host --shell {{shell}} --uid {{uid}} --user {{usuario}}`
+`toolbox init-container --gid {{group_id}} --home {{directorio_home}} --home-link --media-link --mnt-link --monitor-host --shell {{shell}} --uid {{user_id}} --user {{usuario}}`

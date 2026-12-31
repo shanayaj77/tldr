@@ -30,7 +30,7 @@
 
 - Belirli bir işleme ait tüm mesajları göster:
 
-`journalctl _PID={{pid}}`
+`journalctl _PID={{process_id}}`
 
 - Çalıştırılabilir bir uygulama dosyasından gelen tüm mesajları gösterin:
 

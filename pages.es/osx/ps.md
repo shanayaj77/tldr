@@ -17,7 +17,7 @@
 
 - Obtén el PID principal de un proceso:
 
-`ps -o ppid= -p {{pid}}`
+`ps -o ppid= -p {{process_id}}`
 
 - Ordena los procesos por uso de memoria:
 

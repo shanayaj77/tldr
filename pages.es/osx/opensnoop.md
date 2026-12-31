@@ -13,7 +13,7 @@
 
 - Rastrea todos los archivos abiertos por un proceso por PID:
 
-`sudo opensnoop -p {{pid}}`
+`sudo opensnoop -p {{process_id}}`
 
 - Seguimiento de los procesos que abren un archivo especificado:
 

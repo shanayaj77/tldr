@@ -21,4 +21,4 @@
 
 - 특정 PID가 속한 유닛의 사용 설명 페이지 출력:
 
-`systemctl help {{pid}}`
+`systemctl help {{process_id}}`

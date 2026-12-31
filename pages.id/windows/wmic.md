@@ -25,8 +25,8 @@
 
 - Tampilkan data kolom-kolom spesifik terhadap suatu proses:
 
-`wmic process where processid={{pid}} get {{name,commandline}}`
+`wmic process where processid={{process_id}} get {{name,commandline}}`
 
 - Bunuh suatu proses:
 
-`wmic process {{pid}} delete`
+`wmic process {{process_id}} delete`

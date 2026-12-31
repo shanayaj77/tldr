@@ -13,7 +13,7 @@
 
 - Evita a suspensão até que um processo com o PID especificado seja concluído:
 
-`caffeinate -w {{pid}}`
+`caffeinate -w {{process_id}}`
 
 - Evita a suspensão (use `<Ctrl c>` para sair):
 

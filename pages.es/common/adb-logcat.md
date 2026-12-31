@@ -25,7 +25,7 @@
 
 - Muestra los registros de un proceso específico:
 
-`adb logcat --pid {{pid}}`
+`adb logcat --pid {{process_id}}`
 
 - Muestra los registros del proceso de un paquete específico:
 

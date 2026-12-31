@@ -5,12 +5,12 @@
 
 - Examinează limitele și permisiunile procesului:
 
-`prctl {{pid}}`
+`prctl {{process_id}}`
 
 - Examinează limitele și permisiunile procesului într-un format prelucrabil automat:
 
-`prctl -P {{pid}}`
+`prctl -P {{process_id}}`
 
 - Obține o limită specifică pentru un proces care rulează:
 
-`prctl -n process.max-file-descriptor {{pid}}`
+`prctl -n process.max-file-descriptor {{process_id}}`

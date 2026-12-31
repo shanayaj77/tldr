@@ -25,7 +25,7 @@
 
 - 프로세스의 상위 PID 가져오기:
 
-`ps {{[-o|--format]}} ppid= {{[-p|--pid]}} {{pid}}`
+`ps {{[-o|--format]}} ppid= {{[-p|--pid]}} {{process_id}}`
 
 - 메모리 소비를 기준으로 프로세스 정렬:
 

@@ -7,11 +7,11 @@
 
 - 실행 중인 [p]rocess의 우선순위를 증가/감소:
 
-`renice -n {{3}} -p {{pid}}`
+`renice -n {{3}} -p {{process_id}}`
 
 - 특정 [u]ser가 소유한 모든 프로세스의 우선순위를 증가/감소:
 
-`renice -n {{-4}} -u {{uid|사용자}}`
+`renice -n {{-4}} -u {{user_id|사용자}}`
 
 - 프로세스 [g]roup에 속한 모든 프로세스의 우선순위를 증가/감소:
 

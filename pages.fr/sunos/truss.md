@@ -10,7 +10,7 @@
 
 - Commencez à tracer un processus spécifique par son PID :
 
-`truss -p {{pid}}`
+`truss -p {{process_id}}`
 
 - Commencez à tracer un programme en l'exécutant, en affichant les arguments et les variables d'environnement :
 
@@ -18,8 +18,8 @@
 
 - Comptez le temps, les appels et les erreurs pour chaque appel système et rapportez un résumé à la sortie du programme :
 
-`truss -c -p {{pid}}`
+`truss -c -p {{process_id}}`
 
 - Tracez une sortie de filtrage de processus par appel système :
 
-`truss -p {{pid}} -t {{nom_d'appel_système}}`
+`truss -p {{process_id}} -t {{nom_d'appel_système}}`

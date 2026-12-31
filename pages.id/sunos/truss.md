@@ -10,7 +10,7 @@
 
 - Mulai menelusuri sebuah proses tertentu berdasarkan PID-nya:
 
-`truss -p {{pid}}`
+`truss -p {{process_id}}`
 
 - Mulai menelusuri sebuah program dengan mengeksekusinya, tampilkan argumen-argumen dan variabel-variabel lingkungan:
 
@@ -18,8 +18,8 @@
 
 - Menghitung waktu, panggilan, dan error untuk setiap panggilan sistem dan laporkan sebuah ringkasan saat keluar program:
 
-`truss -c -p {{pid}}`
+`truss -c -p {{process_id}}`
 
 - Telusuri proses berdasarkan keluaran dari panggilan sistem:
 
-`truss -p {{pid}} -t {{nama_panggilan_sistem}}`
+`truss -p {{process_id}} -t {{nama_panggilan_sistem}}`

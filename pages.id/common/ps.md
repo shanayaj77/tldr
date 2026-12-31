@@ -25,7 +25,7 @@
 
 - Mengambil induk PID dari sebuah proses:
 
-`ps {{[-o|--format]}} ppid= {{[-p|--pid]}} {{pid}}`
+`ps {{[-o|--format]}} ppid= {{[-p|--pid]}} {{process_id}}`
 
 - Sortir proses berdasarkan konsumsi memori:
 

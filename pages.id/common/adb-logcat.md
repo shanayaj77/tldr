@@ -25,7 +25,7 @@
 
 - Tampilkan pesan-pesan log dari proses tertentu (menurut kode PID proses tersebut):
 
-`adb logcat --pid {{pid}}`
+`adb logcat --pid {{process_id}}`
 
 - Tampilkan pesan-pesan log dari aplikasi tertentu (menurut package identifier seperti `com.example.myapp`):
 

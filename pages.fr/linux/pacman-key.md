@@ -22,16 +22,16 @@
 
 - Reçois une clé depuis un serveur de clés :
 
-`sudo pacman-key {{[-r|--recv-keys]}} "{{uid|nom|email}}"`
+`sudo pacman-key {{[-r|--recv-keys]}} "{{user_id|nom|email}}"`
 
 - Affiche l'empreinte d'une clé du trousseau de clés :
 
-`pacman-key {{[-f|--finger]}} "{{uid|nom|email}}"`
+`pacman-key {{[-f|--finger]}} "{{user_id|nom|email}}"`
 
 - Signe, localement, une clé du trousseau de clés :
 
-`sudo pacman-key --lsign-key "{{uid|nom|email}}"`
+`sudo pacman-key --lsign-key "{{user_id|nom|email}}"`
 
 - Supprime une clé :
 
-`sudo pacman-key {{[-d|--delete]}} "{{uid|nom|email}}"`
+`sudo pacman-key {{[-d|--delete]}} "{{user_id|nom|email}}"`

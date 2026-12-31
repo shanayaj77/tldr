@@ -10,8 +10,8 @@
 
 - Sort a specific process topmost for a custom duration and interval:
 
-`sudo spindump {{pid|partial_name}} {{duration_seconds}} {{interval_milliseconds}}`
+`sudo spindump {{process_id|partial_name}} {{duration_seconds}} {{interval_milliseconds}}`
 
 - Write output to a specific file:
 
-`sudo spindump {{pid|partial_name}} -o {{path/to/output.txt}}`
+`sudo spindump {{process_id|partial_name}} -o {{path/to/output.txt}}`

@@ -30,4 +30,4 @@
 
 - 특정 Polybar 인스턴스에만 메시지 전송 (기본적으로 모든 인스턴스):
 
-`polybar-msg -p {{pid}} {{cmd|action}} {{페이로드}}`
+`polybar-msg -p {{process_id}} {{cmd|action}} {{페이로드}}`

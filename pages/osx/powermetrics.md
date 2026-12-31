@@ -17,7 +17,7 @@
 
 - Order the process list by the specified method (default: `composite`):
 
-`sudo powermetrics {{[-r|--order]}} {{pid|wakeups|cputime|composite}}`
+`sudo powermetrics {{[-r|--order]}} {{process_id|wakeups|cputime|composite}}`
 
 - Display output in machine-readable property list format and print a usage summary on exit:
 

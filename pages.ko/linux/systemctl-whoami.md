@@ -14,7 +14,7 @@
 
 - 특정 프로세스가 속한 유닛 출력:
 
-`systemctl whoami {{pid}}`
+`systemctl whoami {{process_id}}`
 
 - 여러 프로세스가 속한 유닛 출력:
 

@@ -10,7 +10,7 @@
 
 - Rozpocznij śledzenie określonego procesu według jego PID:
 
-`truss -p {{pid}}`
+`truss -p {{process_id}}`
 
 - Rozpocznij śledzenie programu, wykonując go, pokazując argumenty i zmienne środowiskowe:
 
@@ -18,8 +18,8 @@
 
 - Zlicz czas, wywołania i błędy dla każdego wywołania systemowego i raportuj podsumowanie po zakończeniu programu:
 
-`truss -c -p {{pid}}`
+`truss -c -p {{process_id}}`
 
 - Śledź proces filtrując dane wyjściowe według wywołania systemowego:
 
-`truss -p {{pid}} -t {{nazwa_wywołania_systemowego}}`
+`truss -p {{process_id}} -t {{nazwa_wywołania_systemowego}}`

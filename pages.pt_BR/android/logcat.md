@@ -17,7 +17,7 @@
 
 - Exibe logs para um PID específico:
 
-`logcat --pid {{pid}}`
+`logcat --pid {{process_id}}`
 
 - Exibe logs de processo de um pacote específico:
 

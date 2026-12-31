@@ -5,7 +5,7 @@
 
 - Imprime el estado de un PID específico:
 
-`qm {{[g|guest]}} {{[exec-s|exec-status]}} {{100}} {{pid}}`
+`qm {{[g|guest]}} {{[exec-s|exec-status]}} {{100}} {{process_id}}`
 
 - Establece una contraseña para un usuario específico en una máquina virtual de forma interactiva:
 

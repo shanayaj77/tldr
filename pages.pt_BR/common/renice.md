@@ -7,7 +7,7 @@
 
 - Altera a prioridade de um [p]rocesso em execução:
 
-`renice -n {{3}} -p {{pid}}`
+`renice -n {{3}} -p {{process_id}}`
 
 - Altera a prioridade de todos os processos pertencentes a um [u]suário:
 

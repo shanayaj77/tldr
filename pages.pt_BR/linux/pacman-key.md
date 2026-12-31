@@ -22,16 +22,16 @@
 
 - Recebe uma chave do servidor de chaves:
 
-`sudo pacman-key {{[-r|--recv-keys]}} "{{uid|nome|email}}"`
+`sudo pacman-key {{[-r|--recv-keys]}} "{{user_id|nome|email}}"`
 
 - Imprime a impressão digital de uma chave específica:
 
-`pacman-key {{[-f|--finger]}} "{{uid|nome|email}}"`
+`pacman-key {{[-f|--finger]}} "{{user_id|nome|email}}"`
 
 - Assina uma chave importada localmente:
 
-`sudo pacman-key --lsign-key "{{uid|nome|email}}"`
+`sudo pacman-key --lsign-key "{{user_id|nome|email}}"`
 
 - Remove uma chave específica:
 
-`sudo pacman-key {{[-d|--delete]}} "{{uid|nome|email}}"`
+`sudo pacman-key {{[-d|--delete]}} "{{user_id|nome|email}}"`

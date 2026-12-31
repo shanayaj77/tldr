@@ -5,12 +5,12 @@
 
 - செயல்முறை வரம்புகள் மற்றும் அனுமதிகளை ஆய்வு செய்:
 
-`prctl {{pid}}`
+`prctl {{process_id}}`
 
 - இயந்திர பாகுபடுத்தக்கூடிய வடிவத்தில் செயல்முறை வரம்புகள் மற்றும் அனுமதிகளை ஆய்வு செய்:
 
-`prctl -P {{pid}}`
+`prctl -P {{process_id}}`
 
 - இயங்கும் செயல்முறைக்கான குறிப்பிட்ட வரம்பைப் பெறுங்கள்:
 
-`prctl -n process.max-file-descriptor {{pid}}`
+`prctl -n process.max-file-descriptor {{process_id}}`

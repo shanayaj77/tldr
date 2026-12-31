@@ -15,8 +15,8 @@
 
 - 원하는 우선순위를 설정할 수 없는 경우에도 명령 실행 (이 경우는 권한 부족 또는 오래된 커널 버전으로 인해 발생할 수 있음):
 
-`ionice {{[-t|--ignore]}} {{[-n|--classdata]}} {{0..7}} {{[-p|--pid]}} {{pid}}`
+`ionice {{[-t|--ignore]}} {{[-n|--classdata]}} {{0..7}} {{[-p|--pid]}} {{process_id}}`
 
 - 실행 중인 프로세스의 I/O 스케줄링 클래스 및 우선순위 출력:
 
-`ionice {{[-p|--pid]}} {{pid}}`
+`ionice {{[-p|--pid]}} {{process_id}}`

@@ -17,7 +17,7 @@
 
 - Wyświetl logi dla określonego PID:
 
-`logcat --pid {{pid}}`
+`logcat --pid {{process_id}}`
 
 - Wyświetl logi dla procesu określonego pakietu:
 

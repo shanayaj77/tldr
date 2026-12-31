@@ -5,12 +5,12 @@
 
 - Belirtilen işlemin limit ve izinlerini incele:
 
-`prctl {{pid}}`
+`prctl {{process_id}}`
 
 - İşlem limit ve izinlerini makineye dayanıklı formatta incele:
 
-`prctl -P {{pid}}`
+`prctl -P {{process_id}}`
 
 - Çalışan işlem için belirtilen limiti öğren:
 
-`prctl -n process.max-file-descriptor {{pid}}`
+`prctl -n process.max-file-descriptor {{process_id}}`

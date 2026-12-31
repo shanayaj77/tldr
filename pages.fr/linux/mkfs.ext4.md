@@ -13,4 +13,4 @@
 
 - Crée un système de fichiers ext4 appartenant à un utilisateur et à un groupe spécifiques :
 
-`sudo mkfs.ext4 -E root_owner={{uid}}:{{gid}} {{/dev/sdXY}}`
+`sudo mkfs.ext4 -E root_owner={{user_id}}:{{group_id}} {{/dev/sdXY}}`

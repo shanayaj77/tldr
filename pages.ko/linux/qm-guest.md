@@ -5,7 +5,7 @@
 
 - 특정 PID의 상태 출력:
 
-`qm {{[g|guest]}} {{[exec-s|exec-status]}} {{100}} {{pid}}`
+`qm {{[g|guest]}} {{[exec-s|exec-status]}} {{100}} {{process_id}}`
 
 - 가상 머신 내 특정 사용자에 대해 비밀번호를 대화식으로 설정:
 

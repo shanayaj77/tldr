@@ -30,7 +30,7 @@
 
 - 특정 프로세스의 모든 메시지 표시:
 
-`journalctl _PID={{pid}}`
+`journalctl _PID={{process_id}}`
 
 - 특정 실행 파일의 모든 메시지 표시:
 

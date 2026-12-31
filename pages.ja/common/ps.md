@@ -25,7 +25,7 @@
 
 - プロセスの親 pid を取得する:
 
-`ps {{[-o|--format]}} ppid= {{[-p|--pid]}} {{pid}}`
+`ps {{[-o|--format]}} ppid= {{[-p|--pid]}} {{process_id}}`
 
 - プロセスをメモリ消費量でソート:
 

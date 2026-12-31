@@ -22,16 +22,16 @@
 
 - Ontvang een sleutel van een keyserver:
 
-`sudo pacman-key {{[-r|--recv-keys]}} "{{uid|naam|email}}"`
+`sudo pacman-key {{[-r|--recv-keys]}} "{{user_id|naam|email}}"`
 
 - Toon de vingerafdruk van een specifieke sleutel:
 
-`pacman-key {{[-f|--finger]}} "{{uid|naam|email}}"`
+`pacman-key {{[-f|--finger]}} "{{user_id|naam|email}}"`
 
 - Onderteken een geïmporteerde sleutel lokaal:
 
-`sudo pacman-key --lsign-key "{{uid|naam|email}}"`
+`sudo pacman-key --lsign-key "{{user_id|naam|email}}"`
 
 - Verwijder een specifieke sleutel:
 
-`sudo pacman-key {{[-d|--delete]}} "{{uid|naam|email}}"`
+`sudo pacman-key {{[-d|--delete]}} "{{user_id|naam|email}}"`

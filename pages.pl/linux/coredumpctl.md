@@ -13,7 +13,7 @@
 
 - Wyświetl informacje o zrzutach pamięci programu o podanym PID:
 
-`coredumpctl info {{pid}}`
+`coredumpctl info {{process_id}}`
 
 - Wywołaj debugger używając ostatniego zrzutu pamięci programu:
 

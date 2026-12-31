@@ -25,7 +25,7 @@
 
 - 显示特定 PID 的日志：
 
-`adb logcat --pid {{pid}}`
+`adb logcat --pid {{process_id}}`
 
 - 显示某个特定软件包的进程日志：
 

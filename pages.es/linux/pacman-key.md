@@ -22,16 +22,16 @@
 
 - Recibe una clave de un servidor de claves:
 
-`sudo pacman-key {{[-r|--recv-keys]}} "{{uid|name|email}}"`
+`sudo pacman-key {{[-r|--recv-keys]}} "{{user_id|name|email}}"`
 
 - Muestra la huella digital de una clave específica:
 
-`pacman-key {{[-f|--finger]}} "{{uid|name|email}}"`
+`pacman-key {{[-f|--finger]}} "{{user_id|name|email}}"`
 
 - Firma una clave importada localmente:
 
-`sudo pacman-key --lsign-key "{{uid|name|email}}"`
+`sudo pacman-key --lsign-key "{{user_id|name|email}}"`
 
 - Elimina una clave específica:
 
-`sudo pacman-key {{[-d|--delete]}} "{{uid|name|email}}"`
+`sudo pacman-key {{[-d|--delete]}} "{{user_id|name|email}}"`

@@ -25,7 +25,7 @@
 
 - 특정 PID에 대한 로그 표시:
 
-`adb logcat --pid {{pid}}`
+`adb logcat --pid {{process_id}}`
 
 - 특정 패키지의 프로세스에 대한 로그 표시:
 

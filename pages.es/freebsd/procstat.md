@@ -5,16 +5,16 @@
 
 - Muestra los descriptores de archivo de un proceso específico:
 
-`procstat fds {{pid}}`
+`procstat fds {{process_id}}`
 
 - Muestra las asignaciones de memoria virtual de un proceso:
 
-`procstat vm {{pid}}`
+`procstat vm {{process_id}}`
 
 - Muestra los argumentos de un proceso:
 
-`procstat arguments {{pid}}`
+`procstat arguments {{process_id}}`
 
 - Muestra los límites de recursos de un proceso:
 
-`procstat rlimit {{pid}}`
+`procstat rlimit {{process_id}}`

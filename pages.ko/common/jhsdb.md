@@ -5,7 +5,7 @@
 
 - Java 프로세스의 스택 및 잠금 정보 출력:
 
-`jhsdb jstack --pid {{pid}}`
+`jhsdb jstack --pid {{process_id}}`
 
 - 코어 덤프를 인터랙티브 디버그 모드에서 열기:
 
@@ -13,8 +13,8 @@
 
 - 원격 디버그 서버 시작:
 
-`jhsdb debugd --pid {{pid}} --serverid {{선택적_고유_id}}`
+`jhsdb debugd --pid {{process_id}} --serverid {{선택적_고유_id}}`
 
 - 프로세스에 인터랙티브 디버그 모드로 연결:
 
-`jhsdb clhsdb --pid {{pid}}`
+`jhsdb clhsdb --pid {{process_id}}`

@@ -25,7 +25,7 @@
 
 - Obtén el PID del proceso padre:
 
-`ps {{[-o|--format]}} ppid= {{[-p|--pid]}} {{pid}}`
+`ps {{[-o|--format]}} ppid= {{[-p|--pid]}} {{process_id}}`
 
 - Ordena los procesos por consumo de memoria:
 

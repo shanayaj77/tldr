@@ -15,4 +15,4 @@
 
 - 특정 BSSID를 대상으로 연결 해제(deauthentication) 공격 수행 (`sudo airodump-ng wifi_interface`를 사용하여 사용 가능한 BSSID 목록을 확인):
 
-`sudo mdk4 {{wifi_인터페이스}} d -B {{bssid}}`
+`sudo mdk4 {{wifi_인터페이스}} d -B {{basic_ssid}}`

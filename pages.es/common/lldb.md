@@ -9,7 +9,7 @@
 
 - Asocia `lldb` a un proceso de ejecución con un PID dado:
 
-`lldb -p {{pid}}`
+`lldb -p {{process_id}}`
 
 - Espera un nuevo proceso con un nombre dado para ejecutarse y asociarse al mismo:
 

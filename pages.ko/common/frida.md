@@ -13,7 +13,7 @@
 
 - PID를 사용하여 실행 중인 프로세스에 연결:
 
-`frida {{[-p|--attach-pid]}} {{pid}}`
+`frida {{[-p|--attach-pid]}} {{process_id}}`
 
 - 프로세스에 JavaScript 스크립트 로드:
 

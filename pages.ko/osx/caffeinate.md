@@ -17,7 +17,7 @@
 
 - 지정된 PID를 가진 프로세스가 완료될 때까지 절전 모드 방지:
 
-`caffeinate -w {{pid}}`
+`caffeinate -w {{process_id}}`
 
 - 디스크 절전 모드 방지 (`<Ctrl c>`로 종료):
 

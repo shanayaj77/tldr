@@ -21,7 +21,7 @@
 
 - 실행 중인 프로세스에 연결하고 디버깅을 시작:
 
-`dlv attach {{pid}}`
+`dlv attach {{process_id}}`
 
 - 프로그램 컴파일 및 추적 시작:
 

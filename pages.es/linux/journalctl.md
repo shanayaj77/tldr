@@ -30,7 +30,7 @@
 
 - Muestra todos los mensajes de un proceso específico:
 
-`journalctl _PID={{pid}}`
+`journalctl _PID={{process_id}}`
 
 - Muestra todos los mensajes de un ejecutable específico:
 

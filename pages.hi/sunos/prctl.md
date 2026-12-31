@@ -5,12 +5,12 @@
 
 - प्रक्रिया सीमाओं और अनुमतियों की जांच करें:
 
-`prctl {{pid}}`
+`prctl {{process_id}}`
 
 - मशीन पार्सेबल प्रारूप में प्रक्रिया सीमाओं और अनुमतियों की जांच करें:
 
-`prctl -P {{pid}}`
+`prctl -P {{process_id}}`
 
 - चल रही प्रक्रिया के लिए विशिष्ट सीमा प्राप्त करें:
 
-`prctl -n process.max-file-descriptor {{pid}}`
+`prctl -n process.max-file-descriptor {{process_id}}`

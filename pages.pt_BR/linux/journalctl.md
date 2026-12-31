@@ -26,7 +26,7 @@
 
 - Mostra todas as mensagens de um processo específico:
 
-`journalctl _PID={{pid}}`
+`journalctl _PID={{process_id}}`
 
 - Mostra todas as mensagens de um executável específico:
 

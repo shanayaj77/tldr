@@ -17,7 +17,7 @@
 
 - Tampilkan log untuk nomor induk (PID) program yang sedang dijalankan:
 
-`logcat --pid {{pid}}`
+`logcat --pid {{process_id}}`
 
 - Tampilkan log untuk (kemasan) aplikasi yang sedang dijalankan:
 

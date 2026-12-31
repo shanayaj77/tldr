@@ -10,7 +10,7 @@
 
 - Belirtilen işlemi onun PID değerini girerek izlemeye başla:
 
-`truss -p {{pid}}`
+`truss -p {{process_id}}`
 
 - Bir programı argümanları ve çevresel değerlerini göstererek başlar:
 
@@ -18,8 +18,8 @@
 
 - Her bir sistem çağrısı için zaman, çağrı ve hataları say ve program çıkışında bunların özetini bildir:
 
-`truss -c -p {{pid}}`
+`truss -c -p {{process_id}}`
 
 - Bir işlemi onun çıktısını sistem çağrısıyla süzerek izle:
 
-`truss -p {{pid}} -t {{system_çağrısı_ismi}}`
+`truss -p {{process_id}} -t {{system_çağrısı_ismi}}`

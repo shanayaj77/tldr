@@ -17,7 +17,7 @@
 
 - 지정한 방식으로 프로세스 목록 정렬(기본값: `composite`):
 
-`sudo powermetrics {{[-r|--order]}} {{pid|wakeups|cputime|composite}}`
+`sudo powermetrics {{[-r|--order]}} {{process_id|wakeups|cputime|composite}}`
 
 - 머신이 처리하기 쉬운 property list 형식으로 출력하고 종료 시 사용량 요약 표시:
 

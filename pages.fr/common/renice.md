@@ -7,11 +7,11 @@
 
 - Augmente ou diminue la priorité d’un [p]rocessus en cours d’exécution :
 
-`renice -n {{3}} -p {{pid}}`
+`renice -n {{3}} -p {{process_id}}`
 
 - Augmente ou diminue la priorité de tous les processus appartenant à un [u]tilisateur :
 
-`renice -n {{-4}} -u {{uid|utilisateur}}`
+`renice -n {{-4}} -u {{user_id|utilisateur}}`
 
 - Augmente ou diminue la priorité de tous les processus appartenant à un [g]roupe de processus :
 

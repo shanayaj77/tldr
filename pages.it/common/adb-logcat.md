@@ -25,7 +25,7 @@
 
 - Visualizza i log per un PID specifico:
 
-`adb logcat --pid {{pid}}`
+`adb logcat --pid {{process_id}}`
 
 - Visualizza i log per il processo di un pacchetto specifico:
 

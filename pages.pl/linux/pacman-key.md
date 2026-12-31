@@ -22,16 +22,16 @@
 
 - Pobierz klucz z serwera kluczy:
 
-`sudo pacman-key {{[-r|--recv-keys]}} "{{uid|imię|email}}"`
+`sudo pacman-key {{[-r|--recv-keys]}} "{{user_id|imię|email}}"`
 
 - Wyświetl odcisk podanego klucza:
 
-`pacman-key {{[-f|--finger]}} "{{uid|imię|email}}"`
+`pacman-key {{[-f|--finger]}} "{{user_id|imię|email}}"`
 
 - Podpisz zaimportowany klucz lokalnie:
 
-`sudo pacman-key --lsign-key "{{uid|imię|email}}"`
+`sudo pacman-key --lsign-key "{{user_id|imię|email}}"`
 
 - Usuń podany klucz:
 
-`sudo pacman-key {{[-d|--delete]}} "{{uid|imię|email}}"`
+`sudo pacman-key {{[-d|--delete]}} "{{user_id|imię|email}}"`

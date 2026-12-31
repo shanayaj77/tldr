@@ -22,16 +22,16 @@
 
 - Получить ключ с сервера ключей:
 
-`sudo pacman-key {{[-r|--recv-keys]}} "{{uid|имя|email}}"`
+`sudo pacman-key {{[-r|--recv-keys]}} "{{user_id|имя|email}}"`
 
 - Вывести отпечаток конкретного ключа:
 
-`pacman-key {{[-f|--finger]}} "{{uid|имя|email}}"`
+`pacman-key {{[-f|--finger]}} "{{user_id|имя|email}}"`
 
 - Подписать импортированный ключ локально:
 
-`sudo pacman-key --lsign-key "{{uid|имя|email}}"`
+`sudo pacman-key --lsign-key "{{user_id|имя|email}}"`
 
 - Удалить конкретный ключ:
 
-`sudo pacman-key {{[-d|--delete]}} "{{uid|имя|email}}"`
+`sudo pacman-key {{[-d|--delete]}} "{{user_id|имя|email}}"`

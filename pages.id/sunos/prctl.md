@@ -5,12 +5,12 @@
 
 - Periksa batas dan perizinan proses:
 
-`prctl {{pid}}`
+`prctl {{process_id}}`
 
 - Periksa batas dan perizinan proses dalam format yang dapat diurai mesin:
 
-`prctl -P {{pid}}`
+`prctl -P {{process_id}}`
 
 - Ambil batas spesifik dari sebuah proses yang berjalan:
 
-`prctl -n process.max-file-descriptor {{pid}}`
+`prctl -n process.max-file-descriptor {{process_id}}`
