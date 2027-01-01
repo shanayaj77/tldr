@@ -2,32 +2,37 @@
 
 > Control Apple's `launchd` manager for launch daemons (system-wide services) and launch agents (per-user programs).
 > `launchd` loads XML-based `*.plist` files placed in the appropriate locations, and runs the corresponding commands according to their defined schedule.
+> Note: services are addressed by a target of a domain and a label, e.g. `gui/501/com.example.agent`, where `501` is the user ID reported by `id -u`.
 > More information: <https://keith.github.io/xcode-man-pages/launchctl.1.html>.
 
-- Activate a user-specific agent to be loaded into `launchd` whenever the user logs in:
+- Load a user-specific agent into the current user's GUI domain, so it runs at login:
 
-`launchctl load ~/Library/LaunchAgents/{{my_script}}.plist`
+`launchctl bootstrap gui/{{uid}} ~/Library/LaunchAgents/{{my_script}}.plist`
 
-- Activate an agent which requires root privileges to run and/or should be loaded whenever any user logs in (note the absence of `~` in the path):
+- Load a system-wide daemon, so it runs at boot even if no user logs in:
 
-`sudo launchctl load /Library/LaunchAgents/{{root_script}}.plist`
+`sudo launchctl bootstrap system /Library/LaunchDaemons/{{system_daemon}}.plist`
 
-- Activate a system-wide daemon to be loaded whenever the system boots up (even if no user logs in):
-
-`sudo launchctl load /Library/LaunchDaemons/{{system_daemon}}.plist`
-
-- Show all loaded agents/daemons, with the PID if the process they specify is currently running, and the exit code returned the last time they ran:
+- Show all loaded agents and daemons, with the PID of the ones currently running and their last exit code:
 
 `launchctl list`
 
-- Unload a currently loaded agent, e.g. to make changes (Note: The plist file is automatically loaded into `launchd` after a reboot and/or logging in):
+- Unload a loaded agent, e.g. to make changes:
 
-`launchctl unload ~/Library/LaunchAgents/{{my_script}}.plist`
+`launchctl bootout gui/{{uid}}/{{label}}`
 
-- Manually run a known (loaded) agent/daemon, even if it is not the right time (Note: This command uses the agent's label, rather than the filename):
+- Manually run a loaded agent or daemon, even if it is not the right time:
 
-`launchctl start {{script_file}}`
+`launchctl kickstart gui/{{uid}}/{{label}}`
 
-- Manually kill the process associated with a known agent/daemon, if it is running:
+- Restart a loaded service, killing the running instance first:
 
-`launchctl stop {{script_file}}`
+`launchctl kickstart -k gui/{{uid}}/{{label}}`
+
+- Enable a service that has been disabled, so it can be loaded again:
+
+`launchctl enable gui/{{uid}}/{{label}}`
+
+- Show why a service was launched, e.g. for debugging:
+
+`launchctl blame gui/{{uid}}/{{label}}`
