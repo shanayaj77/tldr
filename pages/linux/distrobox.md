@@ -1,37 +1,34 @@
 # distrobox
 
 > Use any Linux distribution inside your terminal in a container. Install & use packages inside it while tightly integrating with the host OS, sharing storage (`home` directory) and hardware.
-> Note: `distrobox` isn't a command, but a set of commands.
+> Some subcommands such as `create`, `enter`, `list`, `upgrade`, `stop`, and `rm` have their own usage documentation.
+> See also: `distrobox-export`, `distrobox-host-exec`.
 > More information: <https://github.com/89luca89/distrobox>.
 
-- View documentation for creating containers:
+- Create a Distrobox container using the Ubuntu image:
 
-`tldr distrobox create`
+`distrobox create {{container_name}} {{[-i|--image]}} {{ubuntu:latest}}`
 
-- View documentation for listing container's information:
+- Enter a Distrobox container:
 
-`tldr distrobox list`
+`distrobox enter {{container_name}}`
 
-- View documentation for entering the container:
+- Enter a Distrobox container and run a command at login:
 
-`tldr distrobox enter`
+`distrobox enter {{container_name}} -- {{sh -l}}`
 
-- View documentation for executing a command on the host from inside a container:
+- List all Distrobox containers:
 
-`tldr distrobox-host-exec`
+`distrobox list`
 
-- View documentation for exporting app/service/binary from the container to the host:
+- Upgrade a container using the container's native package manager:
 
-`tldr distrobox-export`
+`distrobox upgrade {{container_name}}`
 
-- View documentation for upgrading containers:
+- Stop a Distrobox container:
 
-`tldr distrobox upgrade`
+`distrobox stop {{container_name}}`
 
-- View documentation for stopping the containers:
+- Remove a Distrobox container:
 
-`tldr distrobox stop`
-
-- View documentation for removing the containers:
-
-`tldr distrobox rm`
+`distrobox rm {{container_name}}`
