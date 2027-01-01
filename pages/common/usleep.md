@@ -9,6 +9,6 @@
 
 `usleep {{microseconds}}`
 
-- Execute a specific command after a 500,000 microseconds delay:
+- Execute a specific command after a 500000 microseconds delay:
 
 `usleep 500000 && {{command}}`

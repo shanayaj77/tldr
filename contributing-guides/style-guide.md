@@ -225,6 +225,15 @@ When describing file formats, primarily use the brand name in plain text (e.g. J
 
 If the command that is being described is part of an interactive mode, mention the word "interactive" in a previous example that enters said mode and mark the beginning of the description for the interactive commands with `[Interactive]`. Interactive mode can be defined as running commands within the command the page describes, and the prompt not having access to programs in $PATH.
 
+### Numbers
+
+Numbers must not be localized. Write numbers in their plain, delocalized form, as they would appear on the command line: use a period (`.`) as the decimal separator and do not use thousands separators, regardless of the page language.
+
+- For example, use `1337.42` rather than `1,337.42`, `1.337,42`, `1'337.42`, or `1 337,42`.
+- For example, use `10000` rather than `10,000`.
+
+This applies to example descriptions as well as example commands, so that numbers are written the same way a user would type them.
+
 ### Standardized Terms
 
 Some terms are used repeatedly throughout pages, and as such, should be standardized. These include:

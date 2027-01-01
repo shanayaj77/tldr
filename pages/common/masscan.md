@@ -9,7 +9,7 @@
 
 `masscan {{ip_address|network_prefix}} {{[-p|--ports]}} 80`
 
-- Scan a class B subnet for the top 100 ports at 100,000 packets per second:
+- Scan a class B subnet for the top 100 ports at 100000 packets per second:
 
 `masscan {{10.0.0.0/16}} --top-ports 100 --rate 100000`
 
